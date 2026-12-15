@@ -1,0 +1,16 @@
+span[style*="text-decoration:underline"] {
+  color: #191919 !important;
+  text-decoration-color: #F0EFED !important;
+}
+
+span[style*="text-decoration:underline"]::selection {
+  color: #F0EFED !important;
+}
+
+.katex .mord.underline .mord {
+  color: #191919 !important;
+}
+
+.katex .mord.underline .mord ::selection {
+  color: #F0EFED !important;
+}
